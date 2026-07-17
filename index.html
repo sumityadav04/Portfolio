@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumit Yadav — Software Development Engineer</title>
+<meta name="description" content="Sumit Yadav — B.Tech CSE (AI & ML) student building computer vision, OCR, and full-stack applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header>
+  <div class="nav-inner">
+    <div class="logo"><span class="dot">&gt;</span> sumit_yadav</div>
+    <nav id="navDrawer">
+      <ul>
+        <li><a href="#about" data-nav>about</a></li>
+        <li><a href="#skills" data-nav>skills</a></li>
+        <li><a href="#projects" data-nav>projects</a></li>
+        <li><a href="#education" data-nav>education</a></li>
+        <li><a href="#contact" data-nav>contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-hint"><kbd>/</kbd> to explore</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navDrawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero wrap" id="home-terminal">
+    <div class="aurora" aria-hidden="true">
+      <div class="aurora-blob b1"></div>
+      <div class="aurora-blob b2"></div>
+      <div class="aurora-blob b3"></div>
+    </div>
+    <div class="grid-overlay"></div>
+    <div class="hero-grid">
+      <div>
+        <div class="avatar-badge load-in" style="--d:0">SY</div>
+        <div class="eyebrow load-in" style="--d:1">available for SDE roles</div>
+        <h1 class="load-in" style="--d:2">Building software that <span class="accent">sees</span>, reads, and responds.</h1>
+        <p class="hero-sub load-in" style="--d:3">I'm Sumit Yadav, a B.Tech Computer Science (AI &amp; ML) student who turns ideas into working prototypes — computer vision tools, OCR pipelines, and full-stack web apps.</p>
+        <div class="hero-cta load-in" style="--d:4">
+          <a href="#projects" class="btn btn-primary magnetic">View projects</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+          <span class="terminal-title">sumit@portfolio: ~</span>
+        </div>
+        <div class="terminal-body" id="termBody"></div>
+        <div class="term-input-row" id="termInputRow">
+          <span class="term-prompt">$</span>
+          <input class="term-input" id="termInput" type="text" placeholder="type a command…" autocomplete="off" spellcheck="false" aria-label="Terminal command input">
+        </div>
+        <div class="term-hint" id="termHint"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">01 / about</div>
+        <h2>Profile</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a <strong>B.Tech Computer Science (AI &amp; ML)</strong> student with hands-on experience building AI-powered applications — from computer vision tools and OCR-based recognition systems to full-stack web projects.</p>
+          <p>I work mainly in <strong>Python and SQL</strong>, with practical experience across Oracle technologies, and lighter exposure to <strong>Java, HTML, CSS, and C</strong>. I like turning rough ideas into working prototypes fast, using tools like Git, Streamlit, and Jupyter.</p>
+          <p>Right now I'm looking for a <strong>Software Development Engineer</strong> role where I can apply that problem-solving mindset to real engineering challenges.</p>
+        </div>
+        <div class="facts reveal">
+          <div class="fact"><div class="fact-label">Location</div><div class="fact-value">Ghaziabad, Uttar Pradesh, India</div></div>
+          <div class="fact"><div class="fact-label">Focus</div><div class="fact-value">AI / ML, Computer Vision, Full-Stack</div></div>
+          <div class="fact"><div class="fact-label">Currently</div><div class="fact-value">B.Tech CSE (AIML), ABES Engineering College</div></div>
+          <div class="fact"><div class="fact-label">Seeking</div><div class="fact-value">Software Development Engineer roles</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="border-top:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">02 / skills</div>
+        <h2>What I work with</h2>
+        <p class="section-desc">Languages, tools, and technologies I use to design, build, and ship.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card spot tilt reveal">
+          <div class="skill-card-head"><span class="skill-icon">LANG</span><h3>Languages &amp; Databases</h3></div>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">SQL</span><span class="tag">PL/SQL</span>
+          </div>
+        </div>
+        <div class="skill-card spot tilt reveal">
+          <div class="skill-card-head"><span class="skill-icon">ORCL</span><h3>Oracle Technologies</h3></div>
+          <div class="tags">
+            <span class="tag">Oracle APEX</span><span class="tag">Oracle EBS</span>
+          </div>
+        </div>
+        <div class="skill-card spot tilt reveal">
+          <div class="skill-card-head"><span class="skill-icon">WEB</span><h3>Web Technologies</h3></div>
+          <div class="tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span>
+          </div>
+        </div>
+        <div class="skill-card spot tilt reveal">
+          <div class="skill-card-head"><span class="skill-icon">DEV</span><h3>Developer Tools</h3></div>
+          <div class="tags">
+            <span class="tag">Git &amp; GitHub</span><span class="tag">VS Code</span><span class="tag">Jupyter Notebook</span><span class="tag">Streamlit</span><span class="tag">Anaconda Navigator</span><span class="tag">Kaggle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" style="border-top:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">03 / projects</div>
+        <h2>Things I've built</h2>
+        <p class="section-desc">A few projects that show how I think — perception, analysis, and interfaces.</p>
+      </div>
+
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+      </div>
+
+      <div class="projects-list">
+
+        <div class="project-card spot tilt reveal" data-tags="ai">
+          <div class="project-tab"><span class="filename">air_whiteboard.py</span><span class="tab-right"><span class="featured-badge">featured</span><span>computer vision</span></span></div>
+          <div class="project-body">
+            <div>
+              <h3>AI Smart Air Whiteboard</h3>
+              <ul>
+                <li>Recognizes handwritten text and sketches in real time as you draw</li>
+                <li>Combines OCR with image-processing techniques for accurate recognition</li>
+                <li>Interactive GUI that returns AI-generated interpretations of drawings</li>
+                <li>Aimed at improving digital note-taking and visual communication</li>
+              </ul>
+            </div>
+            <div class="project-meta">
+              <div><div class="meta-label">Tech</div><div class="tags"><span class="tag">Python</span><span class="tag">OCR</span><span class="tag">Computer Vision</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card spot tilt reveal" data-tags="ai">
+          <div class="project-tab"><span class="filename">resume_reviewer.py</span><span>applied AI</span></div>
+          <div class="project-body">
+            <div>
+              <h3>Smart Resume Reviewer</h3>
+              <ul>
+                <li>Evaluates resumes against specific job roles using an AI-driven analysis</li>
+                <li>Implements resume parsing, ATS scoring, and keyword matching</li>
+                <li>Gives personalized improvement suggestions based on the match</li>
+                <li>Accepts PDF and text resume uploads with automated feedback generation</li>
+              </ul>
+            </div>
+            <div class="project-meta">
+              <div><div class="meta-label">Tech</div><div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">OpenAI API</span><span class="tag">PyMuPDF</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card spot tilt reveal" data-tags="web">
+          <div class="project-tab"><span class="filename">pet_cure.html</span><span>front-end</span></div>
+          <div class="project-body">
+            <div>
+              <h3>The Pet Cure — Pet Information Website</h3>
+              <ul>
+                <li>Responsive pet care site covering dogs, cats, birds, and other pets</li>
+                <li>Intuitive interface with structured navigation and informative content sections</li>
+                <li>Built with a focus on user-friendly, responsive layouts</li>
+                <li>Designed for accessibility across devices</li>
+              </ul>
+            </div>
+            <div class="project-meta">
+              <div><div class="meta-label">Tech</div><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" style="border-top:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">04 / education</div>
+        <h2>Education &amp; certificates</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-date">Aug 2024 – July 2027</div>
+          <div class="tl-title">B.Tech in Computer Science (AI &amp; ML)</div>
+          <div class="tl-sub">ABES Engineering College · CGPA 6.49</div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">2024</div>
+          <div class="tl-title">Diploma in Computer Science &amp; Engineering</div>
+          <div class="tl-sub">Anjana Institute of Technical Education · 75%</div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">2018</div>
+          <div class="tl-title">Class 10th, UP Board</div>
+          <div class="tl-sub">St. Anthony Inter College · 64.5%</div>
+        </div>
+      </div>
+
+      <div class="certs">
+        <div class="cert-card reveal">
+          <span class="cert-badge">CERT</span>
+          <span class="cert-name">Oracle Cloud Infrastructure (OCI) AI Foundations Associate</span>
+        </div>
+        <div class="cert-card reveal">
+          <span class="cert-badge">CERT</span>
+          <span class="cert-name">AWS Cloud Practitioner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="border-top:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">05 / contact</div>
+        <h2>Let's build something</h2>
+        <p class="section-desc">Open to Software Development Engineer roles and interesting collaborations. Reach out any way that's easy for you.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:sumit.y04nav@gmail.com">sumit.y04nav@gmail.com</a>
+        <button id="copyEmailBtn" data-email="sumit.y04nav@gmail.com"><span class="copy-icon">⧉</span> Copy email</button>
+        <a href="https://www.linkedin.com/in/sumit-yadav-ociai/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sumityadav04" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Sumit Yadav — built with HTML, CSS &amp; a bit of JS.</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
